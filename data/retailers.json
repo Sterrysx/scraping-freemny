@@ -4,34 +4,39 @@
 		"region": "es",
 		"currency": "EUR",
 		"sell_fee_pct": 0.0,
-		"role": "reference"
+		"role": "reference",
+		"search_url": "https://www.pccomponentes.com/buscar/?query={name}"
 	},
 	{
 		"id": "coolmod",
 		"region": "es",
 		"currency": "EUR",
 		"sell_fee_pct": 0.0,
-		"role": "reference"
+		"role": "reference",
+		"search_url": "https://www.coolmod.com/buscar/?q={name}"
 	},
 	{
 		"id": "amazon",
 		"region": "global",
 		"currency": "EUR",
 		"sell_fee_pct": 0.0,
-		"role": "reference"
+		"role": "reference",
+		"search_url": "https://www.amazon.es/s?k={name}"
 	},
 	{
 		"id": "ebay",
 		"region": "global",
 		"currency": "EUR",
 		"sell_fee_pct": 0.1275,
-		"role": "buy_sell"
+		"role": "buy_sell",
+		"search_url": "https://www.ebay.es/sch/i.html?_nkw={name}"
 	},
 	{
 		"id": "wallapop",
 		"region": "global",
 		"currency": "EUR",
 		"sell_fee_pct": 0.05,
-		"role": "buy_sell"
+		"role": "buy_sell",
+		"search_url": "https://api.wallapop.com/api/v3/general/search?keywords={name}"
 	}
 ]

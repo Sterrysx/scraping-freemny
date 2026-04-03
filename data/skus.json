@@ -1,7 +1,49 @@
 [
 	{
-		"id": "placeholder-sku-1",
-		"name": "Placeholder Component 1TB",
+		"id": "samsung-970-evo-plus-1tb",
+		"name": "Samsung 970 EVO Plus 1TB",
+		"category": "ssd",
+		"non_available_at": []
+	},
+	{
+		"id": "samsung-990-pro-1tb",
+		"name": "Samsung 990 Pro 1TB",
+		"category": "ssd",
+		"non_available_at": []
+	},
+	{
+		"id": "wd-black-sn850x-1tb",
+		"name": "WD Black SN850X 1TB",
+		"category": "ssd",
+		"non_available_at": []
+	},
+	{
+		"id": "wd-black-sn770-1tb",
+		"name": "WD Black SN770 1TB",
+		"category": "ssd",
+		"non_available_at": []
+	},
+	{
+		"id": "seagate-firecuda-530-1tb",
+		"name": "Seagate FireCuda 530 1TB",
+		"category": "ssd",
+		"non_available_at": []
+	},
+	{
+		"id": "kingston-fury-renegade-1tb",
+		"name": "Kingston Fury Renegade 1TB",
+		"category": "ssd",
+		"non_available_at": []
+	},
+	{
+		"id": "sabrent-rocket-4-plus-1tb",
+		"name": "Sabrent Rocket 4 Plus 1TB",
+		"category": "ssd",
+		"non_available_at": []
+	},
+	{
+		"id": "crucial-p3-plus-1tb",
+		"name": "Crucial P3 Plus 1TB",
 		"category": "ssd",
 		"non_available_at": []
 	}
