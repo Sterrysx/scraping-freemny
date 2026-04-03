@@ -1,0 +1,37 @@
+[
+	{
+		"id": "pccomponentes",
+		"region": "es",
+		"currency": "EUR",
+		"sell_fee_pct": 0.0,
+		"role": "reference"
+	},
+	{
+		"id": "coolmod",
+		"region": "es",
+		"currency": "EUR",
+		"sell_fee_pct": 0.0,
+		"role": "reference"
+	},
+	{
+		"id": "amazon",
+		"region": "global",
+		"currency": "EUR",
+		"sell_fee_pct": 0.0,
+		"role": "reference"
+	},
+	{
+		"id": "ebay",
+		"region": "global",
+		"currency": "EUR",
+		"sell_fee_pct": 0.1275,
+		"role": "buy_sell"
+	},
+	{
+		"id": "wallapop",
+		"region": "global",
+		"currency": "EUR",
+		"sell_fee_pct": 0.05,
+		"role": "buy_sell"
+	}
+]
